@@ -4,6 +4,8 @@
 
 <h1 align="center">Hey there, I'm Yaseen Ahmad 👋</h1>
 
+**Yaseen Ahmad (yaseenahmadexe)**, freelance full-stack web developer in Peshawar, Pakistan, available for remote projects worldwide. [Hire me](https://yaseenahmadexe.vercel.app/hire-web-developer-peshawar) | [Portfolio](https://yaseenahmadexe.vercel.app)
+
 <p align="center">
   <a href="https://github.com/MrYaseen0">
     <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=FF69B4&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;AI+Integrator;Next.js+%E2%80%A2+React+%E2%80%A2+TypeScript;Building+the+Web%2C+One+Commit+at+a+Time" alt="Typing SVG" />
